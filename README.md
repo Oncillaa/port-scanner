@@ -1,4 +1,4 @@
-![Oncilla Midnight • port-scanner](docs/header.svg)
+![Port Scanner — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
 
 > **Границы проверки:** Используйте только в собственных сетях или в явно согласованной среде. Сетевые проверки при оформлении документации не запускались. Обложка — иллюстрация, не скриншот рабочего запуска.
 
